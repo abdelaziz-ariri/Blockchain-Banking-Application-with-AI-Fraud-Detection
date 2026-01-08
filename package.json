@@ -1,0 +1,18 @@
+{
+  "name": "bancaire-blockchain-local",
+  "version": "2.0.0",
+  "description": "Application bancaire blockchain avec Ganache, Truffle et détection de fraude IA",
+  "scripts": {
+    "start": "node start-app.js",
+    "start-old": "node start-all.js",
+    "start-blockchain": "cd blockchain && npm start",
+    "start-api": "cd api-gateway && npm start",
+    "start-frontend": "cd frontend && npm start",
+    "start-fraud": "cd fraud-detection && python app.py",
+    "install-all": "cd blockchain && npm install && cd ../api-gateway && npm install && cd ../frontend && npm install",
+    "check-setup": "node check-setup.js",
+    "pre-start": "node pre-start-check.js",
+    "compile-contract": "cd blockchain && truffle compile",
+    "migrate-contract": "cd blockchain && truffle migrate"
+  }
+}
